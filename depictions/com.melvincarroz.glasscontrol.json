@@ -19,7 +19,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Each page has sliders for opacity, blur, shine, outline, refraction and shadow, your own color, and a switch that disables Liquid Glass there. Changes take effect immediately.\n\nYou find it in Settings > Glass Control. Respring once after installing.",
+     "markdown": "Each page has sliders for opacity, blur, shine, outline, refraction and shadow, your own color, and a switch that disables Liquid Glass there.",
      "useSpacing": true
     },
     {
