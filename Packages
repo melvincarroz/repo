@@ -1,0 +1,20 @@
+Package: com.melvincarroz.glasscontrol
+Name: Glass Control
+Description: Customize or disable Liquid Glass to your liking with various sliders for opacity, blur, shine, color and more.
+Maintainer: Melvin Carroz
+Author: Melvin Carroz
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 476
+Filename: debs/com.melvincarroz.glasscontrol_1.0_iphoneos-arm64.deb
+Size: 62644
+MD5sum: 7089af3d66160a67b50c6e22e3995521
+SHA1: ee947accd9164114b120ca18a3c0ce02950990f4
+SHA256: d7496b540865b0796590a798cf5062377c6e28e12e313fcf09fef155c0abc247
+Icon: https://melvincarroz.github.io/repo/icons/com.melvincarroz.glasscontrol.png
+Depiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.glasscontrol.html
+SileoDepiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.glasscontrol.json
+Homepage: https://melvincarroz.github.io/repo/
+

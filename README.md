@@ -1,0 +1,19 @@
+# Melvin's Repo
+
+Tweaks by Melvin Carroz, for jailbroken iOS.
+
+Add this source in Sileo:
+
+```
+https://melvincarroz.github.io/repo/
+```
+
+Or open [the web page](https://melvincarroz.github.io/repo/) on your phone and tap **Add to Sileo**.
+
+## Tweaks
+
+- **Glass Control**: Customize or disable Liquid Glass to your liking with various sliders for opacity, blur, shine, color and more.
+
+## License
+
+© 2026 Melvin Carroz. All rights reserved. See [LICENSE](LICENSE).

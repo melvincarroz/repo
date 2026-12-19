@@ -1,0 +1,75 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#0A84FF",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Customize or disable Liquid Glass to your liking with various sliders for opacity, blur, shine, color and more.\n\nMake Liquid Glass look the way you want, or turn it off. Every part of iOS has its own page:",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Dock & Search Pill\n- Folders, Icons & Widgets\n- Lock Screen & Notifications\n- Control Center\n- App Bars & Buttons\n- Menus, Alerts & Other",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Each page has sliders for opacity, blur, shine, outline, refraction and shadow, your own color, and a switch that disables Liquid Glass there. Changes take effect immediately.\n\nYou find it in Settings > Glass Control. Respring once after installing.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "For jailbroken iOS 27 with a rootless setup. Tested on iOS 27.0 only.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "1.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "Melvin Carroz"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Price",
+     "text": "Free"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "© 2026 Melvin Carroz. All rights reserved.",
+     "useSpacing": true
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First version.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

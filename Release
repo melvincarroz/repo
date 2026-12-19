@@ -1,0 +1,24 @@
+Origin: Melvin's Repo
+Label: Melvin's Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Tweaks by Melvin Carroz
+Date: Sat, 19 Dec 2026 21:05:11 +0000
+MD5Sum:
+ c2dd42877eb47b893a387a9c6e4fbac3 915 Packages
+ ae62dfb73d28e57f35b7d397ea28d5d5 481 Packages.gz
+ 06b460511ff0f0519e352994465d395d 557 Packages.bz2
+ e4ec2bde3607508fede4dac633147d42 564 Packages.xz
+SHA1:
+ ca18998aabb78c8a941e79704bc82567dc64927e 915 Packages
+ 2f2330361c9bea17c865c43f23aa1661a5c857bd 481 Packages.gz
+ bd8bf3140f3aa12d299a7b655c4bee186b8f967d 557 Packages.bz2
+ cfd6bb6828a1107e0f7575e1dfde6bdfc1ae7c23 564 Packages.xz
+SHA256:
+ 755ef85fc149f1e932ea9a61022c75d20980e7171065b5e01d38439f76c65d89 915 Packages
+ f207d052a0bbd021ba5c1fc05ff1544667a6cd6f99d5aafb014ffa45386ea40a 481 Packages.gz
+ f967544af0469d3c8b69b9949a28e33c44fd46670901a29b4a5a83b8158599c3 557 Packages.bz2
+ c66dec1ede74d398ef0701de5285bf511a5582ffb48d69dae947acc89f6740f2 564 Packages.xz
