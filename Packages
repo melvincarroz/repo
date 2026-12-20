@@ -1,3 +1,23 @@
+Package: com.melvincarroz.dockcontrol
+Name: Dock Control
+Description: Full control over your dock, with more apps, recent apps, app labels and direct access to the App Library.
+Maintainer: Melvin Carroz
+Author: Melvin Carroz
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 424
+Filename: debs/com.melvincarroz.dockcontrol_1.0_iphoneos-arm64.deb
+Size: 42016
+MD5sum: e9f4c2a29429824badf49271f4232e1a
+SHA1: f97451c5a948ee7bbc8afe394fdb94f9a1a23126
+SHA256: 4d7e64a1a0db924234aa8fa4d925e54642dc24ddff36afdb31ebe8aa264c3cc3
+Icon: https://melvincarroz.github.io/repo/icons/com.melvincarroz.dockcontrol.png
+Depiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.dockcontrol.html
+SileoDepiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.dockcontrol.json
+Homepage: https://melvincarroz.github.io/repo/
+
 Package: com.melvincarroz.glasscontrol
 Name: Glass Control
 Description: Customize or disable Liquid Glass to your liking with various sliders for opacity, blur, shine, color and more.

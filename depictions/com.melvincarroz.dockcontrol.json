@@ -1,0 +1,77 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#0A84FF",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Full control over your dock, with more apps, recent apps, app labels and direct access to the App Library.\n\nSet up your dock the way you want:",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Floating dock style\n- Up to 10 apps in the dock\n- Up to 5 recent apps\n- App Library in the dock\n- App labels under the icons\n- The dock inside apps",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Your favorite and recent apps stay within reach, both on the Home Screen and inside the apps you use.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "1.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "Melvin Carroz"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Price",
+     "text": "Free"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Section",
+     "text": "Tweaks"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "iOS Versions",
+     "text": "27.0-27.3"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "© 2026 Melvin Carroz. All rights reserved.",
+     "useSpacing": true
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First version.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}
