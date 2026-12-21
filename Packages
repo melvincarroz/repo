@@ -18,6 +18,26 @@ Depiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.dockc
 SileoDepiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.dockcontrol.json
 Homepage: https://melvincarroz.github.io/repo/
 
+Package: com.melvincarroz.dockpet
+Name: Dock Pet
+Description: An adorable and customizable pixel cat that lives on your dock, walks around, runs, jumps, naps and plays with you.
+Maintainer: Melvin Carroz
+Author: Melvin Carroz
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 520
+Filename: debs/com.melvincarroz.dockpet_1.0_iphoneos-arm64.deb
+Size: 83656
+MD5sum: 021c31d85eed7f0373546051fbfa6708
+SHA1: d3e9c011bd91daa11fd7b468c3100f79a93d611e
+SHA256: 07703b64e1ee6e1e99dd7d71d9eb682e629813ea5b6f9c170389b7ce299dcb4c
+Icon: https://melvincarroz.github.io/repo/icons/com.melvincarroz.dockpet.png
+Depiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.dockpet.html
+SileoDepiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.dockpet.json
+Homepage: https://melvincarroz.github.io/repo/
+
 Package: com.melvincarroz.glasscontrol
 Name: Glass Control
 Description: Customize or disable Liquid Glass to your liking with various sliders for opacity, blur, shine, color and more.
