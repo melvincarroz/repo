@@ -28,7 +28,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.0"
+     "text": "1.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -61,6 +61,16 @@
    "class": "DepictionStackView",
    "tabname": "Changelog",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Fixes a crash of the Home Screen, for example when a video goes into Picture in Picture.\n- No longer works in the background while it is switched off.",
+     "useSpacing": true
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "1.0",
