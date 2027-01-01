@@ -58,3 +58,23 @@ Depiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.glass
 SileoDepiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.glasscontrol.json
 Homepage: https://melvincarroz.github.io/repo/
 
+Package: com.melvincarroz.orbit
+Name: Orbit
+Description: Your apps on a sphere you can spin and resize.
+Maintainer: Melvin Carroz
+Author: Melvin Carroz
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 480
+Filename: debs/com.melvincarroz.orbit_1.0_iphoneos-arm64.deb
+Size: 69480
+MD5sum: 2f7f8036b442808e09eeb22f0df8fcaf
+SHA1: 7d26a4e96b54525393e8593018d4f0c6ebc55ab9
+SHA256: 7745db169f84cc3f77e18d0d2e5aa7eac2f0e0ae9ac83ff63f5b1076b9840785
+Icon: https://melvincarroz.github.io/repo/icons/com.melvincarroz.orbit.png
+Depiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.orbit.html
+SileoDepiction: https://melvincarroz.github.io/repo/depictions/com.melvincarroz.orbit.json
+Homepage: https://melvincarroz.github.io/repo/
+

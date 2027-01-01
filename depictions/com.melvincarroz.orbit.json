@@ -1,0 +1,77 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#0A84FF",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "Details",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Your apps on a sphere you can spin and resize.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Swipe to spin the sphere\n- Tap an app to open it\n- Pinch to resize\n- Pinch wide open to see your pages, pinch together to go back\n- Icon size, sphere size and spin length\n- Automatic spin and haptic feedback",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Your Home Screen layout is never changed.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "1.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "Melvin Carroz"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Price",
+     "text": "Free"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Section",
+     "text": "Tweaks"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "iOS Versions",
+     "text": "27.0"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "© 2026 Melvin Carroz. All rights reserved.",
+     "useSpacing": true
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "Changelog",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- First version.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

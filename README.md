@@ -15,6 +15,7 @@ Or open [the web page](https://melvincarroz.github.io/repo/) on your phone and t
 - **Dock Control**: Full control over your dock, with more apps, recent apps, app labels and direct access to the App Library.
 - **Dock Pet**: An adorable and customizable pixel cat that lives on your dock, walks around, runs, jumps, naps and plays with you.
 - **Glass Control**: Customize or disable Liquid Glass to your liking with various sliders for opacity, blur, shine, color and more.
+- **Orbit**: Your apps on a sphere you can spin and resize.
 
 ## License
 
